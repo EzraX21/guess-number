@@ -2,6 +2,8 @@
 name = "guess_number"
 version = "0.1.0"
 edition = "2024"
+description = "Rust 猜数字小游戏（练手项目）"
+license = "MIT"
 
 [dependencies]
 rand = "0.10.3"
